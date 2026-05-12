@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>RoamGoa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- optional code -->
+<section class="hero">
+    <div class="hero-box">
+        <h1>🌴 Goa AI Travel Companion</h1>
+
+        <form id="travelForm">
+            <select id="budget">
+                <option value="low">Low</option>
+                <option value="mid">Mid</option>
+                <option value="high">High</option>
+            </select>
+
+            <input type="number" id="days" placeholder="Days" required>
+
+            <select id="interest">
+                <option value="beach">Beach</option>
+                <option value="adventure">Adventure</option>
+                <option value="food">Food</option>
+            </select>
+
+            <button type="submit">Plan Trip</button>
+        </form>
+    </div>
+</section>
+
+<!-- card going down -->
+<section class="cards">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+        <h3>Beach Vibes</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb">
+        <h3>Adventure</h3>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+        <h3>Food</h3>
+    </div>
+</section>
+
+<!-- reuslt -->
+<section id="result"></section>
+
+<!-- MAP -->
+<section class="map">
+    <h2>📍 Suggested Location</h2>
+    <iframe src="https://maps.google.com/maps?q=goa&output=embed"></iframe>
+</section>
+ 
+<!-- Open chat button -->
+<div id="chatToggle">💬</div>
+
+<!-- AI chat box -->
+<div id="chatBox">
+    <div id="chatHeader">AI Assistant 🤖</div>
+
+    <div id="chatMessages"></div>
+
+    <div class="chatInput">
+        <input type="text" id="chatInput" placeholder="Ask something...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
